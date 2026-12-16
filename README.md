@@ -49,7 +49,9 @@ exploring component footprints, placement,
 copper trace routing, vias, and board outlines.
 
 <p align="center">
-  <img src="PCB Layout.png" width="750">
+  <img src="2D_PCB_View.png" width="750">
+  <img src="3D_PCB_View.png" width="750">
+
 </p>
 
 ## 🔧 Physical Hardware Implementation
