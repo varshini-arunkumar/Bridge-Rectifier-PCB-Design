@@ -49,7 +49,7 @@ exploring component footprints, placement,
 copper trace routing, vias, and board outlines.
 
 <p align="center">
-  <img src="PCB_Layout.webp" width="750">
+  <img src="PCB Layout.png" width="750">
 </p>
 
 ## 🔧 Physical Hardware Implementation
@@ -59,7 +59,7 @@ Zero PCB through manual component placement,
 soldering, and interconnections.
 
 <p align="center">
-  <img src="Hardware_Implementation.webp" width="550">
+  <img src="sold.jpeg" width="550">
 </p>
 
 ## 📚 Key Learning Outcomes
